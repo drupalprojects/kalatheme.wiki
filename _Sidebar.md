@@ -6,7 +6,7 @@
  * [Using Custom Bootstrap Libraries](Using-custom-Bootstrap-Libraries)
  * [Installation with Drush](Installation-with-Drush)
 * [Using Kalatheme and Best Practices](Using-Kalatheme-and-Best-Practices)
- * [Kalatheme settings and configuration](Kalatheme-settings-and-config)
+ * [Kalatheme Settings and Configuration](Kalatheme-settings-and-config)
  * [Responsive Toggling](Responsive-Toggling)
  * [Styles Plugin](Styles-Plugin)
  * [Dynamic Grid System](Dynamic-Grid-System)
