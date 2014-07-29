@@ -2,6 +2,8 @@ If you you were able to follow the Setup & Installation guide, congratulations! 
 
 ![Webserver error message][1]
 
+In order to get this working, you will need to configure your webserver (see below instructions) AND turn on the updates module. If the updates module is not turned on, you will continue to see the above error message and won't be able to automatically generate a kalasubtheme.
+
 In order for your webserver to be able to perform the kalamagic you need to make sure that your theme and libraries directories both exist and are writable. Typically libraries are installed in sites/all/libraries and themes are installed in sites/all/themes. Make sure both of these directories exist and if not you can create them on the command line (relative to your drupal installation directory) using...
 
     cd sites/all  
