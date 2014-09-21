@@ -48,6 +48,21 @@ In fact, you could simply have a page.tpl.php file with
 
 If your footer is going to be mostly fixed i would preprocess it as necessary and then hardcode it into your page.tpl.php
 
+## using bootstrap menu
+If not using a fixed header in page.tpl.php you might want to place bootstrap style menus in a panel. For now template.php has to be changed for this. You can use this [template.php](https://gist.github.com/schasoli/2a692caa58157965e216) for a start (it uses tabs with dropdowns) and change it to your needs.
+here is a start for main.css in your subtheme:
+
+*  .nav-tabs > li > a.active,
+*  .nav-tabs > li > a.active:hover,
+*  .nav-tabs > li > a.active:focus {
+*      color: #555;
+*      background-color: #FFF;
+*      border-width: 1px;
+*      border-style: solid;
+*      border-color: #DDD #DDD transparent;
+*  }
+
+
 [3]: https://drupal.org/project/panopoly_theme
 [4]: https://drupal.org/project/panels
 [5]: https://drupal.org/project/panelizer
