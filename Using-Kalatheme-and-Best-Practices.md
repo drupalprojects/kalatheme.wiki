@@ -20,7 +20,7 @@ Kalatheme is different than a lot of Drupal themes so if you are used to using s
 
 6. Don't go insane with device visibility toggling
 
-  With Kalatheme you can hide any panels pane on any device using our [responsive toggling](Responsive-Toggling). This, however, is not a substitute for good design. Try to use this sparingly as it will still load the entire pane and its contents. Make sure if you are hiding a pane with images that those images are as small as possible. If after awhile you realize you are using this feature A LOT it is likely that you have effectively made a separate mobile site which means you no longer really have a responsive site. At this point you might want to consider alternative options such as redesign or having a separate mobile theme.
+  With Kalatheme you can hide any panels pane on any device using our [responsive toggling](Responsive-Toggling). This, however, is not a substitute for good design. Try to use this sparingly as it will still load the entire pane and its contents. Make sure if you are hiding a pane with images that those images are as small as possible. If after awhile you realize you are using this feature A LOT it is likely that you have effectively made a separate mobile site which means you no longer really have a responsive site. At this point you might want to consider alternative options. You could use  <a href="https://www.drupal.org/project/breakpoint_panels">breakpoint_panels</a> to not render any panel, redesign or make a separate mobile theme.
 
 ### Features - See links below!
   * [Kalatheme Settings and Config](Kalatheme-settings-and-config)
