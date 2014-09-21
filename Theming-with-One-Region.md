@@ -51,9 +51,9 @@ If your footer is going to be mostly fixed i would preprocess it as necessary an
 ## using bootstrap menu
 If not using a fixed header in page.tpl.php you might want to place bootstrap style menus in a panel. For now template.php has to be changed for this. You can use this [template.php](https://gist.github.com/schasoli/2a692caa58157965e216) for a start (it uses tabs with dropdowns) and change it to your needs.
 
+[3]:(https://drupal.org/project/panopoly_theme)
+[4]:(https://drupal.org/project/panels)
+[5]:(https://drupal.org/project/panelizer)
+[6]:(https://drupal.org/project/ds)
+[7]:(https://drupal.org/project/context)
 
-[3]: https://drupal.org/project/panopoly_theme
-[4]: https://drupal.org/project/panels
-[5]: https://drupal.org/project/panelizer
-[6]: https://drupal.org/project/ds
-[7]: https://drupal.org/project/context
