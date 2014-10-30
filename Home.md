@@ -2,7 +2,7 @@ Welcome weary traveler! We know your sojourns across the Drupal.org hellscape ha
 
 ### Enough Talk, More Play!
 
-If you are a PERSON OF ACTION and just want to get this party started we recommend you check out our [Quickstart Guide](Quickstarts). This tale of intrigue will captivate your heart and teach you how to go from Drupal Pauper to Drupal Prince(ss) in less than ten minutes. Well, if you are starting with [Pantheon][2] or [Kalabox][3] anyway. Otherwise you'll have to use the boring [Setup and Install Guide](Setup-and-Install-Guide) like everyone else.
+If you are a PERSON OF ACTION and just want to get this party started we recommend you check out our [Quickstart Guide](Quickstarts). This tale of intrigue will captivate your heart and teach you how to go from Drupal Pauper to Drupal Prince(ss) in less than ten minutes. Well, if you are starting with [Pantheon][2] or [Kalabox][3] anyway. Otherwise you'll have to use the boring [Setup and Install Guide](Setup-and-Installation) like everyone else.
 
 ### What is all this hullabaloo about anyway?
 
