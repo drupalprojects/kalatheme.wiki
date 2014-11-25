@@ -1,4 +1,4 @@
-## What are the underlying principals for Kalatheme 4?
+## What are the underlying principles for Kalatheme 4?
 
 1. Speed: this is a tool for people who want to get a quick-start on projects.
 2. Accessible to beginners: This should be accessible to site-builders who would rather create a subtheme through an admin UI
@@ -7,4 +7,6 @@
 
 ## Better Leveraging of Other Open Source Projects
 
+* Fork the master branch and see how to clarify the tooling --> Thiago
+* Try out the stock 4.x branch --> Alec
 * Start with Kalatheme 4.x branch, and see how we can make that a subtheme of Radix core
