@@ -9,3 +9,9 @@ Privileged users can utilize the Kalatheme Pantheon testbed for contributing and
 After doing this, any changes that you make inside Kalatheme will be available to be committed to both the testbed repo and Kalatheme repo.
 
 Contact @soniktrooth if you would like access to the Kalatheme testbed. 
+
+
+
+- DEV: http://dev.kalatheme.kalamuna.com - 7.x-3.x-dev lives here; unstable
+- TEST: http://test.kalatheme.kalamuna.com - period semi-stable states for testing from 3.x-dev
+- LIVE: http://kalatheme.kalamuna.com - current stable point release; the demo site linked to for the public
