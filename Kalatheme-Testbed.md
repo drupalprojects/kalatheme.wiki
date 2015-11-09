@@ -14,5 +14,5 @@ Contact @soniktrooth if you would like access to the Kalatheme testbed.
 ## Environments
 
 - **DEV:** [dev.kalatheme.kalamuna.com](http://dev.kalatheme.kalamuna.com) - 7.x-3.x-dev lives here; unstable
-- **TEST:** [test.kalatheme.kalamuna.com](http://test.kalatheme.kalamuna.com) - period semi-stable states for testing from 3.x-dev
+- **TEST:** [test.kalatheme.kalamuna.com](http://test.kalatheme.kalamuna.com) - periodic semi-stable states for testing from 3.x-dev
 - **LIVE:** [kalatheme.kalamuna.com](http://kalatheme.kalamuna.com) - current stable point release; the demo site linked to for the public
