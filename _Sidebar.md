@@ -14,3 +14,4 @@
  * [Panels Layouts](Panels-Layouts)
 * [Tips, Tricks, and Frequently Asked Questions](Tips,-Tricks,-and-FAQ)
 * [Kalatheme 4.x Roadmap](kalatheme-4.x-roadmap)
+* [Participating](Participation-Guidelines)
